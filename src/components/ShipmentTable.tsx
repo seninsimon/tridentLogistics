@@ -50,12 +50,13 @@ export function ShipmentTable({
         headerClass: "ag-header-bold",
         rowDrag: variant === "active",
         width: 140,
-        
       },
-      { field: "partNo", 
-        headerName: "Part No", 
+      {
+        field: "partNo",
+        headerName: "Part No",
         headerClass: "ag-header-bold",
-        width: 130 },
+        width: 130,
+      },
       {
         field: "productName",
         headerName: "Product Name",
@@ -81,7 +82,6 @@ export function ShipmentTable({
         headerClass: "ag-header-bold",
         width: 90,
         type: "numericColumn",
-       
       },
       {
         field: "unitPrice",
@@ -135,7 +135,12 @@ export function ShipmentTable({
           borderBottom: "1px solid #1a5c47",
         }}
       >
-        <Group gap="lg" wrap="nowrap" justify="center" style={{ overflowX: "auto" }}>
+        <Group
+          gap="lg"
+          wrap="nowrap"
+          justify="center"
+          style={{ overflowX: "auto" }}
+        >
           {/* Shipment ID */}
           <Box style={{ minWidth: 120 }}>
             {/* <Text size="xs" c="rgba(255,255,255,0.7)" mb={2}>
@@ -218,7 +223,7 @@ export function ShipmentTable({
 
           {/* Reference No */}
           <Box style={{ minWidth: 110 }}>
-              {/* <Text size="xs" c="rgba(255,255,255,0.7)" mb={2}>
+            {/* <Text size="xs" c="rgba(255,255,255,0.7)" mb={2}>
                 Reference
               </Text> */}
             <Text
@@ -256,7 +261,7 @@ export function ShipmentTable({
       </Group>
 
       {/* Grid */}
-      <div className="ag-theme-quartz data-font" style={{ width: "100%" }}>
+      <div className="ag-theme-quartz ag-theme-alpine data-font" style={{ width: "100%" }}>
         <AgGridReact
           rowData={data}
           columnDefs={colDefs}
@@ -267,6 +272,16 @@ export function ShipmentTable({
           pagination={true}
           paginationPageSize={15}
           paginationPageSizeSelector={[15, 25, 50]}
+          suppressDragLeaveHidesColumns={true}
+          enableCellTextSelection={true}
+          suppressCellFocus={true}
+          defaultColDef={{
+            sortable: true,
+            filter: true,
+            resizable: true,
+            floatingFilter: true,
+            minWidth: 100,
+          }}
         />
       </div>
     </Box>
