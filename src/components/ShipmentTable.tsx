@@ -196,7 +196,7 @@ const table = useMantineReactTable({
       <Box
         p={5}
         style={{
-          background: "linear-gradient(to bottom, #2d8a6e, #247a5f)",
+          background: "linear-gradient(to bottom, #1f79c8ff, #2c7be3ff)",
           borderBottom: "1px solid #1a5c47",
         }}
       >
