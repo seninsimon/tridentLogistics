@@ -261,14 +261,14 @@ export function ShipmentTable({
       </Group>
 
       {/* Grid */}
-      <div className="ag-theme-quartz ag-theme-alpine data-font" style={{ width: "100%" }}>
+      <div className="ag-theme-quartz ag-theme-alpine data-font" style={{ width: "100%" , height: "430px" }}>
         <AgGridReact
           rowData={data}
           columnDefs={colDefs}
           rowDragManaged={variant === "active"}
           animateRows={true}
           rowSelection="multiple"
-          domLayout="autoHeight"
+          domLayout="normal"
           pagination={true}
           paginationPageSize={15}
           paginationPageSizeSelector={[15, 25, 50]}
