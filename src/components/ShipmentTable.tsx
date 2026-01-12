@@ -224,7 +224,7 @@ export function ShipmentTable({
             <Text
               size="sm"
               fw={600}
-              c="#4fc3f7"
+              c="#080687ff"
               style={{ cursor: referenceNo ? "pointer" : "default" }}
             >
               {referenceNo || "—"}
